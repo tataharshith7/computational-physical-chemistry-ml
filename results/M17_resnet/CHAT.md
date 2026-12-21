@@ -1,0 +1,7 @@
+M17 · Residual Neural Network — ML for thermodynamics
+
+Use this chat for Residual Neural Network in my private tataharshith7/computational-physical-chemistry-ml project. Review the existing code and compare_models.py first. Implement and test this model with reusable Python code and give python3 commands for WSL. Build a compact tabular ResNet with skip connections. Report parameter count and match the MLP budget where feasible.
+
+Save outputs only under results/M17_resnet/. Use compare_models.record('M17_resnet', **row) for metrics. Keep checkpoints and predictions local. Resume without duplicates. Preserve previous baselines. Use the shared grouped QM9 split and identical nested training IDs at 500, 2000, 8000, 32000, 64000 and 90790 molecules for seeds 42, 123, 456, 789 and 2026. Fit separate models for zpve_kcal_mol, cv_cal_mol_K, dipole_D, gap_eV and polarizability_bohr3. Use combined descriptors for M01–M19 and graphs for M20. Fit preprocessing only on training rows. Tune on validation only. Run one fit at a time within 14 GB RAM, measure peak memory and start with a small timing test.
+
+Evaluate internal test data and reserve external testing until all 20 model configurations are frozen and the independent dataset has been checked for overlap and compatible labels. Use the same saved checkpoint for both. Follow BENCHMARK.md for hashes and units. Report measured results, failures and missing runs separately. Do not fabricate scores or modify another model's results.
