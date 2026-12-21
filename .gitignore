@@ -8,3 +8,21 @@ data/processed/
 *.pt
 *.pth
 .vscode/
+
+# Datasets
+data/raw/
+data/processed/
+
+# Trained models
+results/models/
+*.joblib
+*.pkl
+
+# Large prediction files
+*.csv.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
