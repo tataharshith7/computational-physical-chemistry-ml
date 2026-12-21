@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    "composition",
+    "chemistry",
+    "physics"
+  ],
+  "code": {
+    "benchmark.py": "ab828b6edb7a422a6a34ed4a942807965a59f74e744669e52ac7bab0c2c34bda",
+    "ols.py": "be49dced3a2034f8556a1bf4a23307d575cb5a0fb5a89d36e6ddb0b87ef90201",
+    "run_ols.py": "0e1d814cacabf3d62c7cced088b8536a17046655c0a10009bebfb462e258d61e"
+  },
+  "cpu": "",
+  "device": "x86_64",
+  "features": "2ef3126a5e1de5457004cccf1e5b13f9a857ea9de56a17ec61bb53ddbcd76d5b",
+  "limit_bytes": 14000000000,
+  "manifests": "108c65236eedd863979546fa5427a1f1e70860aca7cd0ce906d1e44bb35e96a4",
+  "molecules": "eff2c10f8dc078eb3223d13b8ffac48451b596fcbd4a61b888acb38d4592e2e8",
+  "os": "Linux",
+  "python": "3.14.4",
+  "scale": "StandardScaler",
+  "solver": "gelsd",
+  "threads": 1,
+  "units": {
+    "cv_cal_mol_K": "cal/(mol K)",
+    "dipole_D": "D",
+    "gap_eV": "eV",
+    "polarizability_bohr3": "bohr\u00b3",
+    "zpve_kcal_mol": "kcal/mol"
+  },
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "psutil": "7.2.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0"
+  }
+}

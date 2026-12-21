@@ -1,6 +1,6 @@
 # Molecular property benchmark
 
-**Preliminary** · 0 of 6,000 evaluations.
+**Preliminary** · 2 of 6,000 evaluations.
 
 Each row averages five seeds. Only complete seed groups appear. Tables are sorted by mean RMSE within each target, split and training size. Variation across seeds is descriptive. Deterministic repeats may coincide.
 
@@ -10,8 +10,8 @@ Compare GCN as a graph representation plus model. Other models use the combined 
 
 Model | Evaluations out of 300
 ---|---:
-M01_ols | 0
-M02_ridge | 0
+M01_ols | 1
+M02_ridge | 1
 M03_lasso | 0
 M04_elastic_net | 0
 M05_pls | 0
