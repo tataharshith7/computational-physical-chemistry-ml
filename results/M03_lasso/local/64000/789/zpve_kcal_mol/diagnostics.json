@@ -1,0 +1,85 @@
+{
+  "alpha": 0.00206609179115663,
+  "converged": true,
+  "dual_gap": 0.004159415689331952,
+  "gap_tolerance": 0.004314400529722286,
+  "iterations": 1024,
+  "min_system_available_gb": 11.801063424,
+  "nonzero": 431,
+  "path": [
+    {
+      "alpha": 20.6609179115663,
+      "converged": true,
+      "dual_gap": 0.0,
+      "iterations": 0,
+      "nonzero": 0,
+      "validation_rmse": 20.721579262731822
+    },
+    {
+      "alpha": 6.19827537346989,
+      "converged": true,
+      "dual_gap": 0.0003329271676193457,
+      "iterations": 256,
+      "nonzero": 1,
+      "validation_rmse": 6.525376875511553
+    },
+    {
+      "alpha": 2.06609179115663,
+      "converged": true,
+      "dual_gap": 0.0002545340641604277,
+      "iterations": 512,
+      "nonzero": 5,
+      "validation_rmse": 2.7608258430489943
+    },
+    {
+      "alpha": 0.619827537346989,
+      "converged": true,
+      "dual_gap": 3.5482618314208736e-05,
+      "iterations": 512,
+      "nonzero": 12,
+      "validation_rmse": 1.5370178040966789
+    },
+    {
+      "alpha": 0.206609179115663,
+      "converged": true,
+      "dual_gap": 0.00029264714743576503,
+      "iterations": 512,
+      "nonzero": 26,
+      "validation_rmse": 0.960342965603534
+    },
+    {
+      "alpha": 0.06198275373469891,
+      "converged": true,
+      "dual_gap": 0.0017986887126825446,
+      "iterations": 512,
+      "nonzero": 48,
+      "validation_rmse": 0.6163564960045259
+    },
+    {
+      "alpha": 0.020660917911566302,
+      "converged": true,
+      "dual_gap": 0.0025761982900566194,
+      "iterations": 512,
+      "nonzero": 95,
+      "validation_rmse": 0.4974237026406619
+    },
+    {
+      "alpha": 0.00619827537346989,
+      "converged": true,
+      "dual_gap": 0.0012665526721512693,
+      "iterations": 768,
+      "nonzero": 258,
+      "validation_rmse": 0.4213343185949531
+    },
+    {
+      "alpha": 0.00206609179115663,
+      "converged": true,
+      "dual_gap": 0.004159415689331952,
+      "iterations": 1024,
+      "nonzero": 431,
+      "validation_rmse": 0.385455926481979
+    }
+  ],
+  "peak_method": "VmHWM",
+  "validation_rmse": 0.385455926481979
+}
