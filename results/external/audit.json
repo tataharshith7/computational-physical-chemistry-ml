@@ -1,0 +1,35 @@
+{
+  "count": 8,
+  "dataset": "SmallMoleculeTransfer-v1",
+  "eval_hash": "8361f4d03acd019f48c85db4115a2524963894e7b251e4ed1a206e6e898c92c4",
+  "excluded_overlap": [],
+  "features_verified": true,
+  "files": {
+    "features.npz": "1d248a6c77b2cce069605a9550436d846c42bc797156d3b006544187cc04f390",
+    "molecules.csv": "9a9552c5c8ba94a0664296927e00aa08d63d468e06d9cdfa9b2087353f4637de",
+    "structures.npz": "34096aae2289c648b4646cadfe8e58fac95706876bf76936e31ad3e3a4d18435"
+  },
+  "freeze_scope": "per_model",
+  "labels_verified": true,
+  "method": "PySCF B3LYPG/6-31G(2df,p)",
+  "rdkit": "2026.09.3",
+  "reference_hashes": {
+    "CO.json": "bccd52d8724eccf8252dc2f50a23bac94973e101ba6976395414e6bf048941d9",
+    "CO2.json": "4abbd6c4bd06e733bcd9391da5943fc29533c094d53e8d8a01f86cb07b2a30ad",
+    "F2.json": "fde645768c627e5f898d510b98293f32e104b94d04ff03118edc2a65e9b4dc43",
+    "H2O2.json": "9cca9cb10b25862a200b8b7ba8c289355908fedafa80ef30b3c597a759fec3b7",
+    "HNO.json": "af35d0ebdd9ea219083b436cc00faca0dfec35de8151702d71b0ef67180beb75",
+    "HOF.json": "c14a6db4595587952a645bcb1c2abb7b16338c8ae03f6bd7787b0a19ac33b8bb",
+    "N2O.json": "03253f97bcd29923592ed81473b9c22349527d9106200292ba2e6b4aefe93c99",
+    "NH2F.json": "456802d0afeae1257743a20b86aeecff2af0fe96d0cc783b147839e106edd8c9"
+  },
+  "split_sha256": "222b551b54c5d9fcc57db0769dd99f93b1f8b3b51970fbe87704e000b5534b72",
+  "temperature_K": 298.15,
+  "units": {
+    "cv_cal_mol_K": "cal/(mol K)",
+    "dipole_D": "D",
+    "gap_eV": "eV",
+    "polarizability_bohr3": "bohr\u00b3",
+    "zpve_kcal_mol": "kcal/mol"
+  }
+}
