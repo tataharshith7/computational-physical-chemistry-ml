@@ -1,0 +1,41 @@
+{
+  "candidates": [
+    {
+      "actual_depth": 10,
+      "leaf_count": 240,
+      "max_depth": 10,
+      "min_samples_leaf": 1,
+      "validation_rmse": 0.8033395348365976
+    },
+    {
+      "actual_depth": 10,
+      "leaf_count": 70,
+      "max_depth": 10,
+      "min_samples_leaf": 5,
+      "validation_rmse": 0.7738979956572263
+    },
+    {
+      "actual_depth": 20,
+      "leaf_count": 478,
+      "max_depth": 20,
+      "min_samples_leaf": 1,
+      "validation_rmse": 0.838199900663074
+    },
+    {
+      "actual_depth": 13,
+      "leaf_count": 81,
+      "max_depth": 20,
+      "min_samples_leaf": 5,
+      "validation_rmse": 0.7769592013615093
+    }
+  ],
+  "min_system_available_gb": 13.624410112,
+  "peak_method": "VmHWM",
+  "selected": {
+    "actual_depth": 10,
+    "leaf_count": 70,
+    "max_depth": 10,
+    "min_samples_leaf": 5,
+    "validation_rmse": 0.7738979956572263
+  }
+}
