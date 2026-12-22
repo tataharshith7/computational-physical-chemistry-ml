@@ -1,1 +1,1 @@
-"""M10 · Random Forest — ML for thermodynamics."""
+"""M10 random forest benchmark."""

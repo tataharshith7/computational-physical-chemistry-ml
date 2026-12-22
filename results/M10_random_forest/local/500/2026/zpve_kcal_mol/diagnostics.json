@@ -1,0 +1,42 @@
+{
+  "candidates": [
+    {
+      "actual_depth": 16,
+      "bootstrap": true,
+      "criterion": "squared_error",
+      "leaf_count": 28618,
+      "max_depth": 16,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "validation_rmse": 4.475434778642368
+    },
+    {
+      "actual_depth": 15,
+      "bootstrap": true,
+      "criterion": "squared_error",
+      "leaf_count": 4295,
+      "max_depth": 16,
+      "max_features": "sqrt",
+      "min_samples_leaf": 5,
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "validation_rmse": 5.41762985489921
+    }
+  ],
+  "min_system_available_gb": 13.610512384,
+  "peak_method": "VmHWM",
+  "selected": {
+    "actual_depth": 16,
+    "bootstrap": true,
+    "criterion": "squared_error",
+    "leaf_count": 28618,
+    "max_depth": 16,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "validation_rmse": 4.475434778642368
+  }
+}
