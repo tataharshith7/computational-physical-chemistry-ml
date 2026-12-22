@@ -1,0 +1,53 @@
+{
+  "blocks": [
+    "composition",
+    "chemistry",
+    "physics"
+  ],
+  "code": {
+    "benchmark.py": "ab828b6edb7a422a6a34ed4a942807965a59f74e744669e52ac7bab0c2c34bda",
+    "linear_svr.py": "bdb75c3bf6f8cc5c7af1b612d33f3742f5d79ce6ff0a3a60b6ba216ce92529b5",
+    "run_linear_svr.py": "f1c83d4b6e36ea2ba293c35db98b76c4a966556d13cf99112d5c8131525305c1"
+  },
+  "cpu": "",
+  "device": "cpu",
+  "features": "2ef3126a5e1de5457004cccf1e5b13f9a857ea9de56a17ec61bb53ddbcd76d5b",
+  "limit_bytes": 14000000000,
+  "manifests": "108c65236eedd863979546fa5427a1f1e70860aca7cd0ce906d1e44bb35e96a4",
+  "molecules": "eff2c10f8dc078eb3223d13b8ffac48451b596fcbd4a61b888acb38d4592e2e8",
+  "os": "Linux",
+  "python": "3.14.4",
+  "scale": "StandardScaler",
+  "selection": "validation RMSE",
+  "settings": {
+    "C": [
+      0.01,
+      0.1
+    ],
+    "dual": false,
+    "epsilon": [
+      0.01,
+      0.1
+    ],
+    "loss": "squared_epsilon_insensitive",
+    "max_iter": 5000,
+    "tol": 0.0001
+  },
+  "solver": "LinearSVR",
+  "threads": 1,
+  "units": {
+    "cv_cal_mol_K": "cal/(mol K)",
+    "dipole_D": "D",
+    "gap_eV": "eV",
+    "polarizability_bohr3": "bohr\u00b3",
+    "zpve_kcal_mol": "kcal/mol"
+  },
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "psutil": "7.2.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "candidates": [
+    {
+      "C": 0.01,
+      "converged": true,
+      "epsilon": 0.01,
+      "iterations": 6,
+      "validation_rmse": 0.8232648436265038,
+      "warnings": []
+    },
+    {
+      "C": 0.01,
+      "converged": true,
+      "epsilon": 0.1,
+      "iterations": 6,
+      "validation_rmse": 0.7860529492882835,
+      "warnings": []
+    },
+    {
+      "C": 0.1,
+      "converged": true,
+      "epsilon": 0.01,
+      "iterations": 10,
+      "validation_rmse": 1.1637929652582835,
+      "warnings": []
+    },
+    {
+      "C": 0.1,
+      "converged": true,
+      "epsilon": 0.1,
+      "iterations": 18,
+      "validation_rmse": 0.9916202696860652,
+      "warnings": []
+    }
+  ],
+  "min_system_available_gb": 13.554110464,
+  "peak_method": "VmHWM",
+  "selected": {
+    "C": 0.01,
+    "converged": true,
+    "epsilon": 0.1,
+    "iterations": 6,
+    "validation_rmse": 0.7860529492882835,
+    "warnings": []
+  },
+  "target_mean": 6.926544081097067,
+  "target_scale": 1.2202610656578226
+}
