@@ -1,0 +1,63 @@
+{
+  "active_features": 565,
+  "candidates": [
+    {
+      "alpha": 0.001,
+      "components": 256,
+      "gamma": 0.00017699115044247788,
+      "validation_rmse": 8.1412231844149
+    },
+    {
+      "alpha": 0.1,
+      "components": 256,
+      "gamma": 0.00017699115044247788,
+      "validation_rmse": 8.140993152391653
+    },
+    {
+      "alpha": 0.001,
+      "components": 512,
+      "gamma": 0.00017699115044247788,
+      "validation_rmse": 5.02367999265377
+    },
+    {
+      "alpha": 0.1,
+      "components": 512,
+      "gamma": 0.00017699115044247788,
+      "validation_rmse": 5.024683323611445
+    },
+    {
+      "alpha": 0.001,
+      "components": 256,
+      "gamma": 0.0008849557522123894,
+      "validation_rmse": 10.495376561180775
+    },
+    {
+      "alpha": 0.1,
+      "components": 256,
+      "gamma": 0.0008849557522123894,
+      "validation_rmse": 10.495335339710454
+    },
+    {
+      "alpha": 0.001,
+      "components": 512,
+      "gamma": 0.0008849557522123894,
+      "validation_rmse": 7.590279616298051
+    },
+    {
+      "alpha": 0.1,
+      "components": 512,
+      "gamma": 0.0008849557522123894,
+      "validation_rmse": 7.5902457302040816
+    }
+  ],
+  "device": "xpu:0 Intel(R) Graphics [0x7d51] torch=2.16.0+xpu",
+  "min_system_available_gb": 11.961737216,
+  "peak_method": "VmHWM",
+  "seed": 123,
+  "selected": {
+    "alpha": 0.001,
+    "components": 512,
+    "gamma": 0.00017699115044247788,
+    "validation_rmse": 5.02367999265377
+  }
+}
