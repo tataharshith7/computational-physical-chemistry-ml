@@ -1,0 +1,15 @@
+{
+  "checkpoint_hash": "c8ea93b5697bfbe70e006ef1f6882607e9a52089658e942e56ae19551146c443",
+  "eval_hash": "99c89ea8777d46c23de7e39f16fcbf7140f38d86dc1fb458d98ce0f09bc73172",
+  "fit_s": 13.598503041999948,
+  "mae": 0.8791774233564859,
+  "n_train": 64000,
+  "peak_gb": 1.119879168,
+  "predict_ms_per_molecule": 0.01497967458358652,
+  "r2": 0.926972188788771,
+  "rmse": 1.1061264243355018,
+  "seed": 456,
+  "split": "internal",
+  "target": "cv_cal_mol_K",
+  "train_hash": "759aa81370c20f383917cf7a10c23c5816deb99f9665e7de2062a66f57e11a34"
+}

@@ -1,1 +1,1 @@
-"""M11 · Extra Trees — ML for thermodynamics."""
+"""M11 · Extremely randomized trees for molecular properties."""
