@@ -1,0 +1,57 @@
+{
+  "blas_threads": 1,
+  "blocks": [
+    "composition",
+    "chemistry",
+    "physics"
+  ],
+  "code": {
+    "backend.py": "037eaae4a7dc8504d51a006c7b3613a5fb3efb9e688fdc5abaf5676f4d68231a",
+    "benchmark.py": "ab828b6edb7a422a6a34ed4a942807965a59f74e744669e52ac7bab0c2c34bda",
+    "estimator.py": "5538fc194c4928c720a01628539a83ce209f214ef03b53b1d59c104cb949e7b8",
+    "run_catboost.py": "91bac62a69741c3281cf558fa22b736197a8cfecc9c86f513847a3b1ccde0e6d"
+  },
+  "cpu": "",
+  "device": "cpu",
+  "features": "2ef3126a5e1de5457004cccf1e5b13f9a857ea9de56a17ec61bb53ddbcd76d5b",
+  "limit_bytes": 14000000000,
+  "manifests": "108c65236eedd863979546fa5427a1f1e70860aca7cd0ce906d1e44bb35e96a4",
+  "molecules": "eff2c10f8dc078eb3223d13b8ffac48451b596fcbd4a61b888acb38d4592e2e8",
+  "omp_threads": 8,
+  "os": "Linux",
+  "python": "3.14.4",
+  "scale": "none",
+  "selection": "validation RMSE",
+  "settings": {
+    "allow_writing_files": false,
+    "border_count": 64,
+    "depth": 6,
+    "early_stopping_rounds": 25,
+    "eval_metric": "RMSE",
+    "iterations": 300,
+    "l2_leaf_reg": 3.0,
+    "learning_rate": 0.08,
+    "loss_function": "RMSE",
+    "task_type": "CPU",
+    "thread_count": 8,
+    "use_best_model": true,
+    "verbose": false
+  },
+  "solver": "catboost.CatBoostRegressor",
+  "units": {
+    "cv_cal_mol_K": "cal/(mol K)",
+    "dipole_D": "D",
+    "gap_eV": "eV",
+    "polarizability_bohr3": "bohr\u00b3",
+    "zpve_kcal_mol": "kcal/mol"
+  },
+  "versions": {
+    "catboost": "1.2.10",
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "psutil": "7.2.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0"
+  }
+}
