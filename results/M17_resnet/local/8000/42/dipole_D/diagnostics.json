@@ -1,0 +1,108 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_rmse": 0.982924019327314,
+      "validation_rmse": 1.0522352933645815
+    },
+    {
+      "epoch": 2,
+      "train_rmse": 0.910958142013341,
+      "validation_rmse": 1.0161882960732225
+    },
+    {
+      "epoch": 3,
+      "train_rmse": 0.8487267359933828,
+      "validation_rmse": 1.0001424078436159
+    },
+    {
+      "epoch": 4,
+      "train_rmse": 0.7808037918598032,
+      "validation_rmse": 0.985907501821488
+    },
+    {
+      "epoch": 5,
+      "train_rmse": 0.6978085918152376,
+      "validation_rmse": 0.9921271659167826
+    },
+    {
+      "epoch": 6,
+      "train_rmse": 0.6008268497442288,
+      "validation_rmse": 0.9964659809629047
+    },
+    {
+      "epoch": 7,
+      "train_rmse": 0.5127085162228365,
+      "validation_rmse": 1.015296525807069
+    },
+    {
+      "epoch": 8,
+      "train_rmse": 0.4542509297773728,
+      "validation_rmse": 1.0225515659901196
+    },
+    {
+      "epoch": 9,
+      "train_rmse": 0.3831788008871194,
+      "validation_rmse": 1.0148521558585109
+    },
+    {
+      "epoch": 10,
+      "train_rmse": 0.3473521787663088,
+      "validation_rmse": 1.0232360926848867
+    },
+    {
+      "epoch": 11,
+      "train_rmse": 0.2947310409982934,
+      "validation_rmse": 1.020615075998345
+    },
+    {
+      "epoch": 12,
+      "train_rmse": 0.2626627498991198,
+      "validation_rmse": 1.0253049929682094
+    },
+    {
+      "epoch": 13,
+      "train_rmse": 0.23623342842846154,
+      "validation_rmse": 1.0255212434697902
+    },
+    {
+      "epoch": 14,
+      "train_rmse": 0.21206011148495205,
+      "validation_rmse": 1.0266870937799872
+    },
+    {
+      "epoch": 15,
+      "train_rmse": 0.190035768117731,
+      "validation_rmse": 1.0350028473030228
+    },
+    {
+      "epoch": 16,
+      "train_rmse": 0.16774504689443648,
+      "validation_rmse": 1.0302336356766817
+    },
+    {
+      "epoch": 17,
+      "train_rmse": 0.1514008988011762,
+      "validation_rmse": 1.0300333787894644
+    },
+    {
+      "epoch": 18,
+      "train_rmse": 0.13370442748077574,
+      "validation_rmse": 1.026545929088998
+    },
+    {
+      "epoch": 19,
+      "train_rmse": 0.12716315494927918,
+      "validation_rmse": 1.030833312038403
+    }
+  ],
+  "min_system_available_gb": 11.191595008,
+  "peak_method": "VmHWM",
+  "selected": {
+    "best_epoch": 4,
+    "epochs_run": 19,
+    "m16_parameters": 80769,
+    "parameters": 80763,
+    "validation_rmse": 0.985907501821488
+  }
+}
