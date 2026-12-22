@@ -1,0 +1,176 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_rmse": 1.2330438613386099,
+      "validation_rmse": 1.2245702760948798
+    },
+    {
+      "epoch": 2,
+      "train_rmse": 1.1267928096208175,
+      "validation_rmse": 1.1362203718728843
+    },
+    {
+      "epoch": 3,
+      "train_rmse": 1.0987714080171693,
+      "validation_rmse": 1.1145651022013354
+    },
+    {
+      "epoch": 4,
+      "train_rmse": 1.078464484213399,
+      "validation_rmse": 1.10311687303979
+    },
+    {
+      "epoch": 5,
+      "train_rmse": 1.108157555225726,
+      "validation_rmse": 1.1433513352792397
+    },
+    {
+      "epoch": 6,
+      "train_rmse": 1.057110147022641,
+      "validation_rmse": 1.0897716328608729
+    },
+    {
+      "epoch": 7,
+      "train_rmse": 1.0330655155420712,
+      "validation_rmse": 1.0793074318672844
+    },
+    {
+      "epoch": 8,
+      "train_rmse": 1.0226652048290197,
+      "validation_rmse": 1.0880997950983589
+    },
+    {
+      "epoch": 9,
+      "train_rmse": 1.0047378783118168,
+      "validation_rmse": 1.0724404472748479
+    },
+    {
+      "epoch": 10,
+      "train_rmse": 0.977729630089651,
+      "validation_rmse": 1.069213104250086
+    },
+    {
+      "epoch": 11,
+      "train_rmse": 0.9552133147269104,
+      "validation_rmse": 1.0643107247399375
+    },
+    {
+      "epoch": 12,
+      "train_rmse": 0.9265107535052035,
+      "validation_rmse": 1.0560284736301477
+    },
+    {
+      "epoch": 13,
+      "train_rmse": 0.9673724179584638,
+      "validation_rmse": 1.094118360537259
+    },
+    {
+      "epoch": 14,
+      "train_rmse": 0.881472819633907,
+      "validation_rmse": 1.0586464599476522
+    },
+    {
+      "epoch": 15,
+      "train_rmse": 0.8473728344490357,
+      "validation_rmse": 1.0582351715277516
+    },
+    {
+      "epoch": 16,
+      "train_rmse": 0.8021241215758089,
+      "validation_rmse": 1.057705698715395
+    },
+    {
+      "epoch": 17,
+      "train_rmse": 0.7732940323237809,
+      "validation_rmse": 1.0554051435545515
+    },
+    {
+      "epoch": 18,
+      "train_rmse": 0.7793036750094047,
+      "validation_rmse": 1.0581179130813902
+    },
+    {
+      "epoch": 19,
+      "train_rmse": 0.7115351113428938,
+      "validation_rmse": 1.073397117944551
+    },
+    {
+      "epoch": 20,
+      "train_rmse": 0.686644838547072,
+      "validation_rmse": 1.0645332043334286
+    },
+    {
+      "epoch": 21,
+      "train_rmse": 0.6837467535359085,
+      "validation_rmse": 1.0847901270480826
+    },
+    {
+      "epoch": 22,
+      "train_rmse": 0.6416041689259502,
+      "validation_rmse": 1.105729808742232
+    },
+    {
+      "epoch": 23,
+      "train_rmse": 0.5969665804752526,
+      "validation_rmse": 1.080316292225964
+    },
+    {
+      "epoch": 24,
+      "train_rmse": 0.5653791921069206,
+      "validation_rmse": 1.0978000905637857
+    },
+    {
+      "epoch": 25,
+      "train_rmse": 0.541559228819702,
+      "validation_rmse": 1.0985012001113403
+    },
+    {
+      "epoch": 26,
+      "train_rmse": 0.5305506977877822,
+      "validation_rmse": 1.1172589319216908
+    },
+    {
+      "epoch": 27,
+      "train_rmse": 0.49081308980507876,
+      "validation_rmse": 1.1118680737581073
+    },
+    {
+      "epoch": 28,
+      "train_rmse": 0.49418959432801157,
+      "validation_rmse": 1.122215689720676
+    },
+    {
+      "epoch": 29,
+      "train_rmse": 0.45381868130496406,
+      "validation_rmse": 1.125802720714786
+    },
+    {
+      "epoch": 30,
+      "train_rmse": 0.4415852498550781,
+      "validation_rmse": 1.1281293707201177
+    },
+    {
+      "epoch": 31,
+      "train_rmse": 0.4172137173146057,
+      "validation_rmse": 1.1425805272438265
+    },
+    {
+      "epoch": 32,
+      "train_rmse": 0.4030104618135343,
+      "validation_rmse": 1.1588040287697878
+    }
+  ],
+  "min_system_available_gb": 12.935651328,
+  "peak_method": "VmHWM",
+  "selected": {
+    "angular_frequency_std": 0.021035158095583564,
+    "bandwidth": 47.53945729601885,
+    "best_epoch": 17,
+    "epochs_run": 32,
+    "frequencies": 256,
+    "frequency_seed": 42,
+    "parameters": 73985,
+    "validation_rmse": 1.0554051435545515
+  }
+}
