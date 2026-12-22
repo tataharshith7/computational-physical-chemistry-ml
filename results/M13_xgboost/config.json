@@ -1,0 +1,57 @@
+{
+  "blas_threads": 1,
+  "blocks": [
+    "composition",
+    "chemistry",
+    "physics"
+  ],
+  "code": {
+    "benchmark.py": "ab828b6edb7a422a6a34ed4a942807965a59f74e744669e52ac7bab0c2c34bda",
+    "estimator.py": "6f5ad77ec9f23d2ecb54576cbc3fbcda5efd0cf5c02d38dbe8ce4a915d54b9ed",
+    "run_xgboost.py": "6f8d8263878db69543eee04c1d1afbfbf7fd126b5de00eb38fe26f2975d6a258"
+  },
+  "cpu": "",
+  "device": "cpu",
+  "features": "2ef3126a5e1de5457004cccf1e5b13f9a857ea9de56a17ec61bb53ddbcd76d5b",
+  "limit_bytes": 14000000000,
+  "manifests": "108c65236eedd863979546fa5427a1f1e70860aca7cd0ce906d1e44bb35e96a4",
+  "molecules": "eff2c10f8dc078eb3223d13b8ffac48451b596fcbd4a61b888acb38d4592e2e8",
+  "omp_threads": 2,
+  "os": "Linux",
+  "python": "3.14.4",
+  "scale": "none",
+  "selection": "validation RMSE",
+  "settings": {
+    "colsample_bytree": 0.8,
+    "device": "cpu",
+    "early_stopping_rounds": 25,
+    "eval_metric": "rmse",
+    "learning_rate": 0.08,
+    "max_bin": 128,
+    "max_depth": 6,
+    "min_child_weight": 5,
+    "n_estimators": 300,
+    "n_jobs": 2,
+    "objective": "reg:squarederror",
+    "reg_lambda": 1.0,
+    "subsample": 0.9,
+    "tree_method": "hist"
+  },
+  "solver": "XGBRegressor",
+  "units": {
+    "cv_cal_mol_K": "cal/(mol K)",
+    "dipole_D": "D",
+    "gap_eV": "eV",
+    "polarizability_bohr3": "bohr\u00b3",
+    "zpve_kcal_mol": "kcal/mol"
+  },
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "psutil": "7.2.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "xgboost": "3.5.0"
+  }
+}
