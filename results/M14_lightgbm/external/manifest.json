@@ -1,0 +1,19 @@
+{
+  "config": "daad73336e7ba7e2e1479044c8170ec47b9d54c5fd7e0fde3cb235dda3a5204c",
+  "count": 8,
+  "dataset": "SmallMoleculeTransfer-v1",
+  "eval_hash": "8361f4d03acd019f48c85db4115a2524963894e7b251e4ed1a206e6e898c92c4",
+  "inputs": {
+    "audit.json": "1327393705ac73856f17693a7b1a6229c6081be4a6469726648aea9e937f0e25",
+    "features.npz": "1d248a6c77b2cce069605a9550436d846c42bc797156d3b006544187cc04f390",
+    "molecules.csv": "9a9552c5c8ba94a0664296927e00aa08d63d468e06d9cdfa9b2087353f4637de",
+    "structures.npz": "34096aae2289c648b4646cadfe8e58fac95706876bf76936e31ad3e3a4d18435"
+  },
+  "targets": [
+    "cv_cal_mol_K",
+    "dipole_D",
+    "gap_eV",
+    "polarizability_bohr3",
+    "zpve_kcal_mol"
+  ]
+}
