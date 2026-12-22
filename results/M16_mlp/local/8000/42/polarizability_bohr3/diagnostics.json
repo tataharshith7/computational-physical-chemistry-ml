@@ -1,0 +1,172 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_rmse": 3.0191741613840013,
+      "validation_rmse": 3.0146530932316873
+    },
+    {
+      "epoch": 2,
+      "train_rmse": 1.8272461727398253,
+      "validation_rmse": 2.015956212318646
+    },
+    {
+      "epoch": 3,
+      "train_rmse": 1.4080701410319594,
+      "validation_rmse": 1.6850789887714879
+    },
+    {
+      "epoch": 4,
+      "train_rmse": 1.144030837282643,
+      "validation_rmse": 1.504194393993376
+    },
+    {
+      "epoch": 5,
+      "train_rmse": 0.9906267230188888,
+      "validation_rmse": 1.401261417893745
+    },
+    {
+      "epoch": 6,
+      "train_rmse": 0.8685050783701571,
+      "validation_rmse": 1.34216308084595
+    },
+    {
+      "epoch": 7,
+      "train_rmse": 0.7479880042271336,
+      "validation_rmse": 1.280519877603722
+    },
+    {
+      "epoch": 8,
+      "train_rmse": 0.6555216370994056,
+      "validation_rmse": 1.251647107068444
+    },
+    {
+      "epoch": 9,
+      "train_rmse": 0.5639801929788429,
+      "validation_rmse": 1.2262748086073083
+    },
+    {
+      "epoch": 10,
+      "train_rmse": 0.5090377604057477,
+      "validation_rmse": 1.2147380485309052
+    },
+    {
+      "epoch": 11,
+      "train_rmse": 0.4500405331090232,
+      "validation_rmse": 1.200194991850981
+    },
+    {
+      "epoch": 12,
+      "train_rmse": 0.41480025414346217,
+      "validation_rmse": 1.1996665715450159
+    },
+    {
+      "epoch": 13,
+      "train_rmse": 0.37565925096803227,
+      "validation_rmse": 1.196032369639421
+    },
+    {
+      "epoch": 14,
+      "train_rmse": 0.36294404361988225,
+      "validation_rmse": 1.193280659640264
+    },
+    {
+      "epoch": 15,
+      "train_rmse": 0.3213608462654759,
+      "validation_rmse": 1.186589293802736
+    },
+    {
+      "epoch": 16,
+      "train_rmse": 0.29158511816030164,
+      "validation_rmse": 1.1877308716349702
+    },
+    {
+      "epoch": 17,
+      "train_rmse": 0.29685713555774146,
+      "validation_rmse": 1.181601046108393
+    },
+    {
+      "epoch": 18,
+      "train_rmse": 0.3191316824581924,
+      "validation_rmse": 1.2018062488482617
+    },
+    {
+      "epoch": 19,
+      "train_rmse": 0.26231903194317124,
+      "validation_rmse": 1.2125216328010124
+    },
+    {
+      "epoch": 20,
+      "train_rmse": 0.23587391090543486,
+      "validation_rmse": 1.2089681687188927
+    },
+    {
+      "epoch": 21,
+      "train_rmse": 0.22054489463549184,
+      "validation_rmse": 1.207662990560143
+    },
+    {
+      "epoch": 22,
+      "train_rmse": 0.20390785688561627,
+      "validation_rmse": 1.207618497270426
+    },
+    {
+      "epoch": 23,
+      "train_rmse": 0.18955584951747229,
+      "validation_rmse": 1.208524985557835
+    },
+    {
+      "epoch": 24,
+      "train_rmse": 0.1730114696683382,
+      "validation_rmse": 1.2088579353438074
+    },
+    {
+      "epoch": 25,
+      "train_rmse": 0.16595558068159394,
+      "validation_rmse": 1.206448173773487
+    },
+    {
+      "epoch": 26,
+      "train_rmse": 0.15032526610214159,
+      "validation_rmse": 1.2062074600768717
+    },
+    {
+      "epoch": 27,
+      "train_rmse": 0.14805498349621507,
+      "validation_rmse": 1.206791871938436
+    },
+    {
+      "epoch": 28,
+      "train_rmse": 0.13423252126439428,
+      "validation_rmse": 1.2068086194126553
+    },
+    {
+      "epoch": 29,
+      "train_rmse": 0.13059613999998074,
+      "validation_rmse": 1.2064555476613896
+    },
+    {
+      "epoch": 30,
+      "train_rmse": 0.1165515940743494,
+      "validation_rmse": 1.2066248971208462
+    },
+    {
+      "epoch": 31,
+      "train_rmse": 0.11973060681707903,
+      "validation_rmse": 1.2080251859354236
+    },
+    {
+      "epoch": 32,
+      "train_rmse": 0.1169895983289672,
+      "validation_rmse": 1.205619423761932
+    }
+  ],
+  "min_system_available_gb": 11.19377408,
+  "peak_method": "VmHWM",
+  "selected": {
+    "best_epoch": 17,
+    "epochs_run": 32,
+    "parameters": 80769,
+    "validation_rmse": 1.181601046108393
+  }
+}
