@@ -114,6 +114,29 @@ row(492,['Train','Leader','Rank'],[76,118,70],21,1)
 for l,n in enumerate(sizes):
  r=ranks(subset('internal',n));row(513+l*21,[f'{n:,}',name(r.index[0]),f'{r.avg.min():.2f}'],[76,118,70],21)
 para(677,'The curves follow the three highest-ranked models at full size. The table considers all 20 models at each size. Horizontal positions mark successive training budgets at equal spacing. Smaller training sets favor different methods, including Lasso at 2,000 molecules.')
+page('07   /   Conclusion','Choosing a model for molecular prediction',
+     '20 models    /    Five properties    /    Six training sizes    /    Five seeds    /    6,000 evaluations')
+box(36,126,548,76,pale)
+tx(50,150,'No single model led across all properties and training sizes.',12,1,teal)
+para(171,'ResNet ranked first overall at full training size. XGBoost led when each training size had equal weight. The graph network achieved the lowest errors for two electronic properties.',10,50,518)
+
+def conclusion_section(y, heading, body):
+ tx(36,y,heading,12,1,ink)
+ return para(y+21,body,10.5)+18
+
+y=conclusion_section(232,'How the choice changes with training size',
+    'With 90,790 training molecules, ResNet (M17) ranked first on the internal QM9 test set for each of the five seeds. Its mean rank was 2.16 across properties and seeds. It achieved the lowest mean RMSE for zero-point vibrational energy, constant-volume heat capacity and isotropic polarizability.')
+y=para(y-7,'Across all six training sizes, XGBoost (M13) achieved the best mean rank of 3.35. This makes it a useful starting point when the amount of available data varies. At a specific training size, simpler models can still lead. For example, Lasso ranked first at 2,000 molecules.',10.5)+18
+y=conclusion_section(y,'What molecular representation may explain',
+    'The graph convolutional network (M20) achieved the lowest mean RMSE for dipole moment (0.7164 D) and the HOMO–LUMO gap (0.2440 eV). These results suggest that explicit atomic connectivity may help predict these properties. The graph model differed from the other models in both its inputs and architecture, so the benchmark cannot isolate the contribution of connectivity alone.')
+y=conclusion_section(y,'Limits of the external evidence',
+    'XGBoost also ranked first on the external panel at full training size. With only eight molecules, individual errors can strongly influence the ranking. Repeating training with five seeds measures sensitivity to training randomness on the same molecules. It leaves uncertainty about performance on new chemical families. QM9 uses computed reference values, so agreement with experiment remains an open question.')
+y=conclusion_section(y,'Priorities for further study',
+    'A larger independent test set with verified molecular identities and consistent reference methods would provide a stronger test of transfer. Comparing matched models with and without three-dimensional geometry could clarify which properties benefit from spatial information. Equivariant graph networks, physical constraints and uncertainty estimates could then be evaluated against the same baselines and experimental measurements.')
+box(36,y,548,1,pale)
+y=para(y+19,'The benchmark provides a reproducible way to choose a model for a specific property and training budget while keeping the test molecules, training subsets and scoring rules consistent across models.',10.5)
+assert y < 785, y
+
 for p in splits:
  d=subset(p)
  for j,t in enumerate(units):
